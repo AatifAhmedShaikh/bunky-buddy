@@ -11,35 +11,43 @@ Add your subjects, mark yourself present or bunked, and BUNKMATE tells you the o
 
 ## Screenshots
 
-### Dashboard
-Every subject at a glance, with today's classes marked and how many more you can skip.
-Data Structures at 88% can skip the next 7; the ones near 75% get no such luxury.
+### Your attendance
+Today's classes up front, with one-tap present / missed / cancelled marking.
+It also calls out unmarked classes so nothing silently slips.
 
-![Dashboard](docs/screenshots/dashboard.jpg)
+<img src="docs/screenshots/your-attendance.jpg" width="320" alt="Your attendance">
+
+### Scan your timetable
+No typing your whole timetable in by hand — scan a document and OCR reads it,
+then fills in your classes automatically. Adding by hand is still there if you prefer.
+
+<img src="docs/screenshots/scan-timetable.jpg" width="320" alt="Scan a document to add classes">
 
 ### Plan a skip
 Pick a range — tomorrow, rest of the week, next 7 days — and see exactly what bunking does to each subject.
-It flags which subjects break 75% and how many classes you'd need to recover.
+Here, skipping all 5 classes keeps everything above the line.
 
-![Plan a skip](docs/screenshots/plan-skip.jpg)
+<img src="docs/screenshots/plan-a-skip.jpg" width="320" alt="Plan a skip">
 
-### Timetable
-Your week, with each class labelled Can Skip or Cannot Skip before you even get out of bed.
+### Class schedule
+Your day laid out with rooms and timings, each class labelled Can Skip before you even get out of bed.
 
-![Timetable](docs/screenshots/timetable.jpg)
+<img src="docs/screenshots/class-schedule.jpg" width="320" alt="Class schedule">
 
-### Add a subject
-Name, attended, missed, requirement. That's it — the maths starts immediately.
+### Attendance history
+Every change logged with a timestamp, so you can see exactly when a count moved.
 
-![Add a subject](docs/screenshots/add-subject.jpg)
+<img src="docs/screenshots/attendance-history.jpg" width="320" alt="Attendance history">
 
-### History
-Every change logged, with undo for half-asleep taps.
+### Settings
+Daily reminder, semester end date for skip projections, haptics, and your batch —
+plus the overall attended / missed / percentage summary.
 
-![History](docs/screenshots/history.jpg)
+<img src="docs/screenshots/settings.jpg" width="320" alt="Settings">
 
 ## What it does
 
+- Scan your timetable with OCR and get your classes filled in automatically, or add them by hand
 - Subject-wise attendance with attended/total, target %, and a safe / on-the-edge / danger status
 - Safe-bunk calculation per subject, plus a "what if I skip N more?" slider
 - Recovery math when you drop below target
