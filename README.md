@@ -9,6 +9,35 @@ Add your subjects, mark yourself present or bunked, and BUNKMATE tells you the o
 - how many more classes you can skip and still stay above your target (75% by default), and
 - if you're already below it, how many classes in a row you need to attend to climb back.
 
+## Screenshots
+
+### Dashboard
+Every subject at a glance, with today's classes marked and how many more you can skip.
+Data Structures at 88% can skip the next 7; the ones near 75% get no such luxury.
+
+![Dashboard](docs/screenshots/dashboard.jpg)
+
+### Plan a skip
+Pick a range — tomorrow, rest of the week, next 7 days — and see exactly what bunking does to each subject.
+It flags which subjects break 75% and how many classes you'd need to recover.
+
+![Plan a skip](docs/screenshots/plan-skip.jpg)
+
+### Timetable
+Your week, with each class labelled Can Skip or Cannot Skip before you even get out of bed.
+
+![Timetable](docs/screenshots/timetable.jpg)
+
+### Add a subject
+Name, attended, missed, requirement. That's it — the maths starts immediately.
+
+![Add a subject](docs/screenshots/add-subject.jpg)
+
+### History
+Every change logged, with undo for half-asleep taps.
+
+![History](docs/screenshots/history.jpg)
+
 ## What it does
 
 - Subject-wise attendance with attended/total, target %, and a safe / on-the-edge / danger status
